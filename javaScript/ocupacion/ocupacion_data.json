@@ -1,0 +1,57 @@
+{
+  "2025": {
+    "ocupacionPromedio": 83.45,
+    "graficoMensual": [
+      { "mes": 1, "promedioOcupacion": 79.3 },
+      { "mes": 2, "promedioOcupacion": 81.1 },
+      { "mes": 3, "promedioOcupacion": 84.7 },
+      { "mes": 4, "promedioOcupacion": 85.9 },
+      { "mes": 5, "promedioOcupacion": 87.2 },
+      { "mes": 6, "promedioOcupacion": 88.4 },
+      { "mes": 7, "promedioOcupacion": 89.1 },
+      { "mes": 8, "promedioOcupacion": 90.5 },
+      { "mes": 9, "promedioOcupacion": 85.0 },
+      { "mes": 10, "promedioOcupacion": 84.1 },
+      { "mes": 11, "promedioOcupacion": 82.5 },
+      { "mes": 12, "promedioOcupacion": 80.3 }
+    ],
+    "vuelosBaja": [
+      { "idVuelo": 101, "porcentajeOcupacion": 57.4, "fechaSalida": "2025-03-12" },
+      { "idVuelo": 132, "porcentajeOcupacion": 59.2, "fechaSalida": "2025-06-05" },
+      { "idVuelo": 144, "porcentajeOcupacion": 52.8, "fechaSalida": "2025-09-22" }
+    ],
+    "precioDinamico": [
+      { "idVuelo": 101, "capacidad": 150, "ocupados": 86, "porcentajeOcup": 57.3, "base": 120000, "inc": 10, "final": 132000 },
+      { "idVuelo": 132, "capacidad": 180, "ocupados": 106, "porcentajeOcup": 58.9, "base": 115000, "inc": 12, "final": 128800 },
+      { "idVuelo": 144, "capacidad": 160, "ocupados": 85, "porcentajeOcup": 53.1, "base": 110000, "inc": 8, "final": 118800 }
+    ]
+  },
+
+  "2024": {
+    "ocupacionPromedio": 78.26,
+    "graficoMensual": [
+      { "mes": 1, "promedioOcupacion": 72.4 },
+      { "mes": 2, "promedioOcupacion": 45.2 },
+      { "mes": 3, "promedioOcupacion": 76.8 },
+      { "mes": 4, "promedioOcupacion": 48.5 },
+      { "mes": 5, "promedioOcupacion": 79.9 },
+      { "mes": 6, "promedioOcupacion": 40.7 },
+      { "mes": 7, "promedioOcupacion": 71.3 },
+      { "mes": 8, "promedioOcupacion": 72.9 },
+      { "mes": 9, "promedioOcupacion": 79.2 },
+      { "mes": 10, "promedioOcupacion": 77.8 },
+      { "mes": 11, "promedioOcupacion": 76.4 },
+      { "mes": 12, "promedioOcupacion": 74.6 }
+    ],
+    "vuelosBaja": [
+      { "idVuelo": 92, "porcentajeOcupacion": 58.1, "fechaSalida": "2024-02-10" },
+      { "idVuelo": 115, "porcentajeOcupacion": 55.7, "fechaSalida": "2024-07-08" },
+      { "idVuelo": 134, "porcentajeOcupacion": 59.3, "fechaSalida": "2024-10-16" }
+    ],
+    "precioDinamico": [
+      { "idVuelo": 92, "capacidad": 140, "ocupados": 82, "porcentajeOcup": 58.5, "base": 108000, "inc": 9, "final": 117720 },
+      { "idVuelo": 115, "capacidad": 170, "ocupados": 95, "porcentajeOcup": 55.9, "base": 112000, "inc": 10, "final": 123200 },
+      { "idVuelo": 134, "capacidad": 150, "ocupados": 89, "porcentajeOcup": 59.3, "base": 106000, "inc": 8, "final": 114480 }
+    ]
+  }
+}
